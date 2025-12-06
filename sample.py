@@ -21,7 +21,7 @@ OUTPUT_DIR = "./unsloth_lora_output"
 BATCH_SIZE = 1
 GRADIENT_ACCUMULATION = 8
 LEARNING_RATE = 2e-4
-EPOCHS = 3
+EPOCHS = 4
 MAX_NEW_TOKENS = 128
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
